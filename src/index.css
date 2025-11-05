@@ -1,0 +1,79 @@
+/* 🌑 Reset defaults */
+body {
+  margin: 0;
+  font-family: 'Inter', Arial, sans-serif;
+  background-color: #121212; /* dark mode background */
+  color: #E0E0E0; /* light grey text */
+}
+
+/* 🧱 Layout */
+header {
+  background-color: #1F4068; /* deep blue/navy */
+  color: #FFFFFF;
+  padding: 1.2rem;
+  text-align: center;
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+
+footer {
+  background-color: #0D1117; /* almost black */
+  color: #ABB2BF;
+  padding: 1rem;
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+main {
+  max-width: 650px;
+  margin: 3rem auto;
+  padding: 1.5rem;
+}
+
+/* 🧾 Form Styles */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+input, textarea {
+  padding: 0.9rem;
+  border: 1px solid #30363D;
+  border-radius: 12px;
+  font-size: 1rem;
+  background-color: #1E2228;
+  color: #E0E0E0;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #6A737D;
+}
+
+input:focus, textarea:focus {
+  border-color: #58A6FF;
+  outline: none;
+  box-shadow: 0 0 0 4px rgba(88, 166, 255, 0.4);
+  background-color: #23272E;
+}
+
+/* 🪪 Preview Card */
+.preview-card {
+  background-color: #1E2228;
+  border-radius: 16px;
+  padding: 2rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.6);
+}
+
+.preview-card h2 {
+  font-size: 1.4rem;
+  margin-bottom: 0.7rem;
+  color: #58A6FF;
+}
+
+.preview-card p {
+  color: #C9D1D9;
+  line-height: 1.5;
+}
